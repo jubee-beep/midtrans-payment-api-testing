@@ -27,7 +27,32 @@ A beginner-friendly, hands-on API testing portfolio project using **Postman** an
 4. Open **Settings > Access Keys**.
 5. Generate a Sandbox Server Key with appropriate Snap Checkout permissions. Save it securely: the key is shown only once.
 
-**Result:** [ ] Sandbox account and access key ready
+**Result:** [x] Sandbox account and access key ready
+### Sandbox API Credentials Configuration
+
+**Environment:** Sandbox
+
+**Server Key Name:** Postman-Sandbox-Testing
+
+**Authentication Method:** Basic Authentication
+
+**Permissions:**
+- Snap Checkout: Write
+- Core API: Read
+- Payment Link: None
+- Invoicing: None
+- Subscriptions: None
+- Expire Transaction: None
+- Cancel Transaction: None
+- Refund Transaction: None
+- Check Balance: None
+
+**Key Expiration:** 60 days
+
+**Security Measures:**
+- Server Key stored securely.
+- API credentials excluded from GitHub.
+- Limited permissions based on testing requirements.
 
 ### Step 2: Configure Postman
 1. Create a collection named `Midtrans Sandbox API Testing`.
