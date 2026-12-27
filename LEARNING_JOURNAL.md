@@ -35,10 +35,10 @@ Still exploring the Midtrans dashboard and
 learning which credentials are needed for API testing.
 
 ### 📌 Next Steps
-- Obtain Sandbox API credentials.
-- Configure authentication in Postman.
-- Send the first API request.
-- Validate the API response.
+- Troubleshoot HTTP 401 Unauthorized.
+- Verify Basic Authentication configuration.
+- Successfully create a Sandbox payment transaction.
+- Validate the API response using Postman tests.
 
 ## Day 1: Troubleshooting Postman Environment Variables
 
@@ -80,4 +80,53 @@ on those variables.
 
 ### Status
 
-Fix identified. Awaiting request verification.
+Resolved.
+
+After selecting the Midtrans Sandbox environment,
+Postman successfully resolved the base URL and
+sent the request.
+
+The request then returned HTTP 401 Unauthorized,
+indicating a separate authentication issue.
+## Day 1: Troubleshooting HTTP 401 Unauthorized
+
+### Issue Encountered
+
+After activating the Midtrans Sandbox environment,
+the POST request successfully reached the API
+but returned:
+
+HTTP Status: 401 Unauthorized
+
+Response:
+{
+    "error": "Unauthorized"
+}
+
+### Initial Investigation
+
+The request was configured using Basic Authentication.
+
+Username: {{midtrans_server_key}}
+Password: Empty
+
+The Sandbox environment was selected.
+
+### Possible Causes
+
+- Incorrect or unresolved Server Key variable.
+- Incorrect Server Key value.
+- Conflicting Authorization headers.
+- Authentication configuration issue.
+
+### Troubleshooting Plan
+
+1. Verify the Server Key environment variable.
+2. Confirm the request uses Basic Authentication.
+3. Check for duplicate Authorization headers.
+4. Confirm Sandbox endpoint and credentials.
+5. Resend the request.
+
+### Status
+
+Investigation in progress.
