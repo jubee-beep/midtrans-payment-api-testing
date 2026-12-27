@@ -13,6 +13,11 @@ a GitHub repository for documenting API testing.
 - Created a public GitHub repository.
 - Added the initial README.md.
 - Located the Access Keys settings.
+- Generated a Midtrans Sandbox Server Key.
+- Configured API access permissions.
+- Enabled Write permission for Snap Checkout.
+- Enabled Read permission for Core API.
+- Set Server Key expiration to 60 days.
 
 ### 💡 What I Learned
 - Sandbox is used to simulate payment transactions
@@ -20,6 +25,10 @@ a GitHub repository for documenting API testing.
 - Production is intended for live transactions.
 - API credentials are required to authenticate
   requests to Midtrans.
+- Midtrans uses Basic Authentication for standard payment APIs.
+- Server Keys must remain confidential.
+- API permissions can restrict access to specific operations.
+- Applying least-privilege access helps improve security.
 
 ### 🚧 Challenges
 Still exploring the Midtrans dashboard and
