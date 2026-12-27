@@ -93,7 +93,7 @@ pm.test("Snap token and redirect URL are returned", function () {
 });
 ```
 
-**Result:** [ ] Transaction created; sanitized response captured
+**Result:** [x] Transaction created; sanitized response captured
 
 ### Step 4: GET - Check transaction status
 After initiating a payment, check the order's status using:
@@ -115,7 +115,7 @@ Use the same Basic Auth configuration. Check the response's `transaction_status`
 ## Test Case Log
 | ID | Method | Scenario | Expected result | Actual result | Status |
 |---|---|---|---|---|---|
-| TC-01 | POST | Create valid Snap transaction | HTTP 201; token and redirect URL | Not run | Pending |
+| TC-01 | POST | Create valid Snap transaction | HTTP 201; token and redirect URL | HTTP 201 | ✅ PASS |
 | TC-02 | GET | Check status of a test order | Status response for a valid order | Not run | Pending |
 | TC-03 | POST | Invalid credentials | Authentication error | Not run | Pending |
 
