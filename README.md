@@ -124,3 +124,13 @@ midtrans-payment-api-testing/
 
 ## Portfolio Note
 This project builds on previous practice with the YouTube Data API, including GET, POST, PUT, DELETE, OAuth 2.0, Postman variables, and response tests. The focus here is payment API workflows and testing, not implementing every CRUD method.
+
+## 📚 Learning Progress
+
+This project documents my hands-on learning journey
+with Midtrans Payment API testing using Postman.
+
+I record my progress, challenges, troubleshooting,
+and lessons learned throughout the project.
+
+📖 [Read My Learning Journal](LEARNING_JOURNAL.md)
