@@ -94,6 +94,17 @@ pm.test("Snap token and redirect URL are returned", function () {
 ```
 
 **Result:** [x] Transaction created; sanitized response captured
+### Test Evidence: Successful POST Transaction
+
+The screenshot below demonstrates successful
+transaction creation using Midtrans Sandbox.
+
+- HTTP Status: 201 Created
+- Automated Tests: 3/3 Passed
+- Authentication: Basic Auth
+- Environment: Sandbox
+
+![Successful POST Transaction](evidence/post-create-transaction-success.png)
 
 ### Step 4: GET - Check transaction status
 After initiating a payment, check the order's status using:
