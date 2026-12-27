@@ -129,4 +129,64 @@ The Sandbox environment was selected.
 
 ### Status
 
-Investigation in progress.
+Resolved.
+
+The HTTP 401 Unauthorized error occurred because
+I mistakenly used the Midtrans Signature Secret Key
+instead of the Server Key for Basic Authentication.
+
+After replacing the incorrect credential with the
+correct Sandbox Server Key, the POST request
+successfully returned HTTP 201 Created.
+
+All three automated tests passed.
+## Day 1: First Successful Payment API Request
+
+### Objective
+
+Create a test payment transaction using the
+Midtrans Snap API and validate the response.
+
+### Request Details
+
+Method: POST
+
+Endpoint:
+https://app.sandbox.midtrans.com/snap/v1/transactions
+
+Authentication:
+Basic Auth using Sandbox Server Key.
+
+### Request Body
+
+{
+  "transaction_details": {
+    "order_id": "portfolio-order-001",
+    "gross_amount": 10000
+  }
+}
+
+### Actual Results
+
+HTTP Status: 201 Created
+
+Response Time: 218 ms
+
+Automated Tests: 3/3 Passed
+
+Response contained:
+- Transaction token
+- Redirect URL
+
+### Lessons Learned
+
+- Midtrans Server Key is required for API authentication.
+- Signature Secret Key is used for verifying notifications.
+- HTTP 201 indicates successful transaction creation.
+- Automated tests help validate API responses.
+- Creating a payment transaction does not mean
+  the payment has been completed.
+
+### Status
+
+PASSED
