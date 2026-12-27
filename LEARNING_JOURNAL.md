@@ -39,3 +39,45 @@ learning which credentials are needed for API testing.
 - Configure authentication in Postman.
 - Send the first API request.
 - Validate the API response.
+
+## Day 1: Troubleshooting Postman Environment Variables
+
+### Issue Encountered
+
+While attempting to create my first Midtrans
+Sandbox payment transaction, Postman returned:
+
+Error: getaddrinfo ENOTFOUND {{snap_base_url}}
+
+### Initial Hypothesis
+
+I initially suspected that the error occurred
+because I had stored my variables in the Postman
+environment instead of the collection.
+
+### Root Cause
+
+The Midtrans Sandbox environment had been created,
+but it was not selected as the active environment.
+
+As a result, Postman could not resolve the
+{{snap_base_url}} variable into its actual URL.
+
+### Troubleshooting Steps
+
+1. Checked the existing Postman environment variables.
+2. Confirmed that snap_base_url was configured.
+3. Identified that Postman displayed "No Environment".
+4. Selected "Midtrans Sandbox" as the active environment.
+5. Prepared to resend the API request.
+
+### Lesson Learned
+
+Creating environment variables is not enough.
+The correct Postman environment must also be
+selected before sending requests that depend
+on those variables.
+
+### Status
+
+Fix identified. Awaiting request verification.
