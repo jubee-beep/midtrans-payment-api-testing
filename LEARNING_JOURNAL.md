@@ -266,3 +266,35 @@ Used a Postman After-response script to:
 
 ### Status
 PASSED
+## Day 2: Successful GET Transaction Status Verification
+
+### Objective
+Retrieve and validate the payment status of
+an existing Midtrans Sandbox transaction.
+
+### Request Details
+Method: GET
+
+Endpoint:
+/v2/{{order_id}}/status
+
+Order ID: portfolio-order-002
+
+### Actual Results
+- HTTP Status: 200 OK
+- Response Time: 157 ms
+- Automated Tests: 3/3 Passed
+- Transaction Status: pending
+- Payment Method: BCA Virtual Account
+- Amount: IDR 10,000
+
+### Lessons Learned
+- POST creates a payment session.
+- Selecting a payment method initiates the transaction.
+- GET retrieves the current transaction status.
+- HTTP 200 does not mean the payment was completed.
+- The transaction_status field identifies the payment state.
+- Postman environment variables can connect API requests.
+
+### Status
+PASSED
