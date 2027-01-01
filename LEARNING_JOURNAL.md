@@ -298,3 +298,50 @@ Order ID: portfolio-order-002
 
 ### Status
 PASSED
+
+## Day 2: Successful Sandbox Payment Simulation
+
+### Objective
+Simulate a successful BCA Virtual Account payment
+and verify the transaction status using Postman.
+
+### Test Scenario
+Verify that a pending transaction changes to
+settlement after a successful Sandbox payment.
+
+### Test Steps
+1. Created a transaction using the Snap API.
+2. Opened the Snap checkout page.
+3. Selected BCA Virtual Account.
+4. Retrieved the transaction status using GET.
+5. Confirmed the initial status was pending.
+6. Opened the Midtrans Sandbox Payment Simulator.
+7. Simulated payment using the BCA Virtual Account.
+8. Sent another GET request to verify payment.
+9. Validated the settlement status using Postman tests.
+
+### Test Data
+- Order ID: portfolio-order-002
+- Amount: IDR 10,000
+- Payment Method: BCA Virtual Account
+- Environment: Sandbox
+
+### Actual Results
+- HTTP Status: 200 OK
+- Transaction Status: settlement
+- Fraud Status: accept
+- Response Time: 190 ms
+- Automated Tests: 4/4 Passed
+
+### Lessons Learned
+- A successful POST request creates a payment session.
+- Payment status changes throughout the transaction lifecycle.
+- Pending means the transaction is awaiting payment.
+- Settlement indicates successful payment processing.
+- Postman tests can validate business logic,
+  not just HTTP status codes.
+- Sandbox simulators allow payment testing
+  without transferring real money.
+
+### Status
+PASSED
