@@ -231,3 +231,38 @@ Possible causes:
 
 ### Status
 Investigation in progress.
+
+## Day 2: Automating Transaction Variables
+
+### Objective
+Create a new Midtrans Sandbox transaction and
+automatically save the transaction information
+for subsequent API requests.
+
+### Request
+Method: POST
+
+Order ID: portfolio-order-002
+
+Amount: IDR 10,000
+
+### Results
+- HTTP Status: 201 Created
+- Response Time: 190 ms
+- Automated Tests: 3/3 Passed
+- Transaction token returned successfully.
+- Redirect URL returned successfully.
+
+### Automation Implemented
+Used a Postman After-response script to:
+1. Save the redirect URL to an environment variable.
+2. Update the order_id variable automatically.
+
+### What I Learned
+- Postman scripts can extract data from API responses.
+- Environment variables can connect multiple API requests.
+- Automating variable updates reduces manual input errors.
+- Creating a transaction does not mean payment is completed.
+
+### Status
+PASSED
