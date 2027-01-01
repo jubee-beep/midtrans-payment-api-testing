@@ -138,7 +138,20 @@ Use the same Basic Auth configuration. Check the response's `transaction_status`
 
 ### Test Evidence
 
-evidence/get-transaction-status-pending.png
+midtrans-payment-api-testing/evidence/get-transaction-status-pending.png
+
+### Successful Payment Simulation Evidence
+
+The screenshot below demonstrates successful
+payment settlement verification using Midtrans Sandbox.
+
+- Order ID: portfolio-order-002
+- Payment Method: BCA Virtual Account
+- Previous Status: pending
+- Final Status: settlement
+- Automated Tests: 4/4 Passed
+
+midtrans-payment-api-testing/evidence/get-transaction-status-settlement.png
 
 ### Step 5: Test scenarios (planned)
 - [ ] Successful sandbox payment
