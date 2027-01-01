@@ -190,3 +190,44 @@ Response contained:
 ### Status
 
 PASSED
+
+## Day 2: GET Transaction Status API
+
+### Objective
+Retrieve the payment status of an existing
+Midtrans Sandbox transaction.
+
+### Request Details
+Method: GET
+
+Endpoint:
+/v2/{{order_id}}/status
+
+Authentication:
+Basic Auth using Sandbox Server Key.
+
+### Actual Result
+HTTP Status: 200 OK
+
+Response Body:
+- status_code: 404
+- status_message: Transaction doesn't exist.
+
+Automated Tests: 1/3 Passed
+
+### Initial Investigation
+The GET request reached the Midtrans API,
+but the requested transaction was not found.
+
+Possible causes:
+- Incorrect Order ID.
+- Payment transaction not yet initiated.
+
+### Next Steps
+1. Verify the Order ID.
+2. Open the Snap Sandbox checkout page.
+3. Initiate a test payment.
+4. Retry the GET Status API.
+
+### Status
+Investigation in progress.
