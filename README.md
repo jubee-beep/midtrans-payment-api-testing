@@ -64,7 +64,7 @@ A beginner-friendly, hands-on API testing portfolio project using **Postman** an
 4. For requests, select **Authorization > Basic Auth**. Set **Username** to your Server Key variable, and leave **Password** blank.
 5. Add headers `Content-Type: application/json` and `Accept: application/json`.
 
-**Result:** [ ] Postman collection configured
+**Result:** [x] Postman collection configured
 
 ### Step 3: POST - Create a Snap transaction
 **Endpoint:** `POST {{snap_base_url}}/snap/v1/transactions`
@@ -113,7 +113,32 @@ After initiating a payment, check the order's status using:
 
 Use the same Basic Auth configuration. Check the response's `transaction_status` and other relevant fields. A newly created Snap token may not yet represent an initiated payment, so complete or simulate the payment flow first when appropriate.
 
-**Result:** [ ] Status checked and documented
+### GET Transaction Status - Test Results
+
+**Method:** GET
+
+**Endpoint:**
+`{{core_base_url}}/v2/{{order_id}}/status`
+
+**Order ID:** portfolio-order-002
+
+**HTTP Status:** 200 OK
+
+**Transaction Status:** pending
+
+**Payment Method:** BCA Virtual Account
+
+**Response Time:** 157 ms
+
+**Automated Tests:** 3/3 Passed
+
+**Test Result:** PASS
+
+**Result:** [x] Transaction status successfully retrieved.
+
+### Test Evidence
+
+evidence/get-transaction-status-pending.png
 
 ### Step 5: Test scenarios (planned)
 - [ ] Successful sandbox payment
@@ -126,8 +151,8 @@ Use the same Basic Auth configuration. Check the response's `transaction_status`
 ## Test Case Log
 | ID | Method | Scenario | Expected result | Actual result | Status |
 |---|---|---|---|---|---|
-| TC-01 | POST | Create valid Snap transaction | HTTP 201; token and redirect URL | HTTP 201 | ✅ PASS |
-| TC-02 | GET | Check status of a test order | Status response for a valid order | Not run | Pending |
+| TC-01 | POST | Create valid Snap transaction | HTTP 201, token, and redirect URL | HTTP 201, snap back url created, 3/3 test passed | ✅ PASS |
+| TC-02 | GET | Check transaction status | HTTP 200 and valid transaction details | HTTP 200, pending, 3/3 tests passed | ✅ PASS |
 | TC-03 | POST | Invalid credentials | Authentication error | Not run | Pending |
 
 ## Repository Structure (planned)
